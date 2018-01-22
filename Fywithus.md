@@ -10,7 +10,7 @@ V glavnem opravljamo:
 
 Fleksibilnost nam omogoča pripravo individualnih programov, znanje in izkušnje pa izvedbo čarterskega prevoza po vaših merah na katero koli svetovno destinacijo. Po dogovoru vam lahko uredimo tudi namestitev, prevoz in različne izlete ali pomagamo pri organizaciji sestankov, srečanj, konferenc ter drugih poslovnih dogodkov.
 
-![Extra-c.jpg](https://sl.wikipedia.org/wiki/Extra_Flugzeugbau#/media/File:Extra-c.jpg)
+![Extra-c](https://sl.wikipedia.org/wiki/Extra_Flugzeugbau#/media/File:Extra-c.jpg)
 
 Uporabljeni linki: 
 [Portorož](http://www.portoroz.si/si/)
